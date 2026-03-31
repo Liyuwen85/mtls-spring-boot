@@ -1,6 +1,6 @@
 # mtls-spring-boot
 
-这是 `mtls-sdk-c++` 配套的 Spring Boot 后端工作区。
+这是“企业级零信任体系通信框架”的服务端侧 Spring Boot 工作区。
 
 它包含：
 
@@ -23,7 +23,9 @@
 
 ## 仓库定位
 
-这个仓库主要用于：
+这个仓库是“企业级零信任体系通信框架”的服务端侧参考实现。
+
+它主要用于：
 
 - 与 `mtls-sdk-c++` 本地联调
 - 协议验证
@@ -73,6 +75,10 @@ mtls-sdk/
 - [Demo README](mtls-spring-boot-demo/README.md)
 - [Demo 中文说明](mtls-spring-boot-demo/README_zh.md)
 - [本地联调说明](LOCAL-SDK-INTEGRATION.zh-CN.md)
+
+## 联系方式
+
+如需技术交流或合作沟通：`doveyh@foxmail.com`
 
 ## 许可证
 

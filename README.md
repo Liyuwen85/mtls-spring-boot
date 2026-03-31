@@ -1,6 +1,6 @@
 # mtls-spring-boot
 
-Spring Boot backend workspace for the `mtls-sdk-c++` ecosystem.
+Spring Boot backend workspace that forms the server-side part of a communication framework for building enterprise-grade zero-trust systems.
 
 It contains:
 
@@ -23,7 +23,9 @@ It contains:
 
 ## Positioning
 
-This repository is intended for:
+This repository is the server-side reference implementation of a communication framework for building enterprise-grade zero-trust systems.
+
+It is intended for:
 
 - local integration with `mtls-sdk-c++`
 - protocol verification
@@ -73,6 +75,10 @@ The C++ repository's Java backend compatibility script defaults to this layout a
 - [Demo README](mtls-spring-boot-demo/README.md)
 - [Demo README in Chinese](mtls-spring-boot-demo/README_zh.md)
 - [Local SDK Integration Guide](LOCAL-SDK-INTEGRATION.md)
+
+## Contact
+
+For collaboration or technical discussion: `doveyh@foxmail.com`
 
 ## License
 
