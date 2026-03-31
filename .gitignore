@@ -41,3 +41,4 @@ certs/server.ext
 **/certs/*.csr
 **/certs/*.srl
 **/certs/*.ext
+**/certs/dev/
