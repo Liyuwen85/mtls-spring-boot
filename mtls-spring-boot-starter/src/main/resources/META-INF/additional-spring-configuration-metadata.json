@@ -1,0 +1,64 @@
+{
+  "properties": [
+    {
+      "name": "netty.server.enabled",
+      "type": "java.lang.Boolean",
+      "defaultValue": true,
+      "description": "Enable or disable the entire mTLS Netty starter auto-configuration."
+    },
+    {
+      "name": "netty.server.enable-application-ack",
+      "type": "java.lang.Boolean",
+      "defaultValue": true,
+      "description": "Enable protocol ACK semantics for inbound and outbound application-data packets."
+    },
+    {
+      "name": "netty.server.enable-application-business-ack",
+      "type": "java.lang.Boolean",
+      "defaultValue": false,
+      "description": "Enable second-stage business acknowledgements after business dispatch completes successfully."
+    },
+    {
+      "name": "netty.server.enable-application-business-ack-details",
+      "type": "java.lang.Boolean",
+      "defaultValue": false,
+      "description": "Emit detailed business ACK payloads with status, code and message fields using protocol v4."
+    },
+    {
+      "name": "netty.server.assume-peer-supports-application-ack",
+      "type": "java.lang.Boolean",
+      "defaultValue": false,
+      "description": "Assume the peer supports ACK framing v3 before any inbound v3 packet is observed. Useful for server-initiated push traffic."
+    },
+    {
+      "name": "netty.server.application-ack-timeout-millis",
+      "type": "java.lang.Integer",
+      "defaultValue": 1500,
+      "description": "Timeout in milliseconds before resending an outbound application-data packet waiting for protocol ACK."
+    },
+    {
+      "name": "netty.server.application-ack-max-retries",
+      "type": "java.lang.Integer",
+      "defaultValue": 3,
+      "description": "Maximum resend attempts for a single outbound application-data packet. Negative values mean unlimited retries."
+    },
+    {
+      "name": "netty.server.application-ack-window-size",
+      "type": "java.lang.Integer",
+      "defaultValue": 0,
+      "description": "Maximum number of outbound application-data packets allowed to wait for protocol ACK at the same time. Zero means unlimited."
+    },
+    {
+      "name": "netty.server.application-dedup-cache-size",
+      "type": "java.lang.Integer",
+      "defaultValue": 4096,
+      "description": "Maximum number of inbound application-data packet ids kept in the deduplication cache."
+    },
+    {
+      "name": "netty.server.application-dedup-ttl-seconds",
+      "type": "java.lang.Integer",
+      "defaultValue": 300,
+      "description": "Retention time in seconds for inbound application-data deduplication entries."
+    }
+  ]
+}
