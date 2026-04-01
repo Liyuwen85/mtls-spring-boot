@@ -9,10 +9,12 @@ It contains:
 - local certificate generation scripts
 - lightweight integration and release documentation
 
-[Chinese README](README.zh-CN.md)  
+[简体中文 README](README.zh-CN.md)  
 [Local SDK Integration Guide](LOCAL-SDK-INTEGRATION.md)  
 [Release Guide](RELEASE.md)  
 [Changelog](CHANGELOG.md)
+
+[Related projects: mtls-sdk-cpp](https://github.com/Liyuwen85/mtls-sdk-cpp)
 
 ## Repository Layout
 
